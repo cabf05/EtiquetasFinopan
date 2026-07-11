@@ -14,4 +14,4 @@ RUN pip install --no-cache-dir -r requirements.txt
 COPY . .
 
 # Comando padrão para executar o aplicativo quando o contêiner for iniciado
-CMD ["streamlit", "run", "app/index.py"]
+CMD ["streamlit", "run", "app/app.py"]
